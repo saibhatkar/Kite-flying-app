@@ -1,0 +1,16 @@
+/* Reset margin and fill background with sky image */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: url('sky.png') no-repeat center center fixed;
+  background-size: cover;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  position: relative;
+  margin: 0 auto;
+  background: transparent; /* show background behind */
+  /* canvas size controlled by JS */
+}
